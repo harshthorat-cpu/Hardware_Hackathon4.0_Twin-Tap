@@ -1,0 +1,13 @@
+kind,pad_a,net_a,ax,ay,pad_b,net_b,bx,by,reason
+CONT,J2.2,GND,4.573,6.304,R2.2,GND,-3.550,6.535,J2.2 cannot be linked to the rest of GND by any reachable pair
+CONT,BT1.2,GND,5.889,-3.846,R2.2,GND,-3.550,6.535,BT1.2 cannot be linked to the rest of GND by any reachable pair
+CONT,D2.2,NET-(D1-A),-17.258,-7.960,D1.2,NET-(D1-A),-17.337,3.630,D2.2 cannot be linked to the rest of NET-(D1-A) by any reachable pair
+CONT,R3.1,NET-(D1-A),-14.936,0.467,D1.2,NET-(D1-A),-17.337,3.630,R3.1 cannot be linked to the rest of NET-(D1-A) by any reachable pair
+CONT,D2.1,NET-(D1-K),-17.258,-4.859,D1.1,NET-(D1-K),-17.337,0.531,D2.1 cannot be linked to the rest of NET-(D1-K) by any reachable pair
+CONT,J2.4,NET-(J2-PIN_4),-0.507,6.304,R2.1,NET-(J2-PIN_4),-6.951,6.535,J2.4 cannot be linked to the rest of NET-(J2-PIN_4) by any reachable pair
+CONT,R1.1,NET-(J2-PIN_4),-11.718,6.152,R2.1,NET-(J2-PIN_4),-6.951,6.535,R1.1 cannot be linked to the rest of NET-(J2-PIN_4) by any reachable pair
+ISO,J2.3,/DI,2.033,6.304,SW1.3,D-(SW1-C-PAD3),-8.894,-7.976,no reachable pad pair between /DI and D-(SW1-C-PAD3)
+ISO,SW1.3,D-(SW1-C-PAD3),-8.894,-7.976,D1.2,NET-(D1-A),-17.337,3.630,no reachable pad pair between D-(SW1-C-PAD3) and NET-(D1-A)
+ISO,SW1.3,D-(SW1-C-PAD3),-8.894,-7.976,D1.1,NET-(D1-K),-17.337,0.531,no reachable pad pair between D-(SW1-C-PAD3) and NET-(D1-K)
+ISO,SW1.3,D-(SW1-C-PAD3),-8.894,-7.976,R2.1,NET-(J2-PIN_4),-6.951,6.535,no reachable pad pair between D-(SW1-C-PAD3) and NET-(J2-PIN_4)
+ISO,D1.2,NET-(D1-A),-17.337,3.630,D1.1,NET-(D1-K),-17.337,0.531,no reachable pad pair between NET-(D1-A) and NET-(D1-K)

@@ -1,0 +1,14 @@
+2026-12-19 01:27:43.759217 M1 reverse -56
+0.454 M1 FAULT limit=56 fault=1 online=1 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN
+0.464 M1 ARMING limit=56 fault=1 online=1 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN
+0.474 M1 READY limit=56 fault=0 online=1 token=F696E747 remaining=0 mask=0 pins=0 pos=UNKNOWN
+0.483 M1 ACCEPTED
+1.474 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=50 mask=2 pins=2 pos=UNKNOWN
+2.475 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=41 mask=3 pins=3 pos=UNKNOWN
+3.474 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=32 mask=1 pins=1 pos=UNKNOWN
+4.474 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=22 mask=8 pins=8 pos=UNKNOWN
+5.474 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=13 mask=C pins=C pos=UNKNOWN
+6.474 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=4 mask=4 pins=4 pos=UNKNOWN
+7.104 M1 SEQUENCE ENDED PINS LOW
+7.105 M1 FAULT limit=56 fault=1 online=0 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN
+8.104 M1 FAULT limit=56 fault=1 online=1 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN

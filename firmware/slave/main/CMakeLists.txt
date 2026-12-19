@@ -1,0 +1,17 @@
+if(TT_FIVE)
+    if(TT_DIAGNOSTIC OR TT_M1 OR TT_M1_ELEVEN OR TT_M1_56)
+        message(FATAL_ERROR "Use a separate build directory for TT_FIVE")
+    endif()
+    set(sources "../../five_app.c" "../../five.c" "../../protocol.c" "../../wire.c")
+elseif(TT_DIAGNOSTIC)
+    set(sources "../../link.c")
+else()
+    set(sources "../../phase2.c" "../../protocol.c" "../../wire.c")
+endif()
+idf_component_register(SRCS ${sources} INCLUDE_DIRS "../.."
+    REQUIRES esp_driver_gpio esp_driver_uart esp_timer esp_driver_usb_serial_jtag esp_hw_support)
+target_compile_definitions(${COMPONENT_LIB} PRIVATE MASTER=0)
+
+if(TT_FIVE)
+    target_compile_definitions(${COMPONENT_LIB} PRIVATE TT_FIVE=1)
+endif()

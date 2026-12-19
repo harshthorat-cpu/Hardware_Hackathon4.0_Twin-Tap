@@ -1,0 +1,8 @@
+kind,pad_a,net_a,ax,ay,pad_b,net_b,bx,by,reason
+CONT,J2.2,GND,-4.492,-0.116,R2.2,GND,3.631,0.116,tips only 8.1 mm apart (need 12.0); tips only -8.1 mm apart (need 12.0)
+CONT,J2.4,NET-(J2-PIN_4),0.588,-0.116,R2.1,NET-(J2-PIN_4),7.032,0.116,tips only 6.4 mm apart (need 12.0); tips only -6.4 mm apart (need 12.0)
+ISO,R2.1,NET-(J2-PIN_4),7.032,0.116,R2.2,GND,3.631,0.116,tips only -3.4 mm apart (need 12.0); tips only 3.4 mm apart (need 12.0)
+ISO,R2.2,GND,3.631,0.116,J2.4,NET-(J2-PIN_4),0.588,-0.116,tips only -3.0 mm apart (need 12.0); tips only 3.0 mm apart (need 12.0)
+ISO,J2.1,NET-(J2-PIN_1),-7.032,-0.116,J2.2,GND,-4.492,-0.116,tips only 2.5 mm apart (need 12.0); tips only -2.5 mm apart (need 12.0)
+ISO,J2.3,/DI,-1.952,-0.116,J2.2,GND,-4.492,-0.116,tips only -2.5 mm apart (need 12.0); tips only 2.5 mm apart (need 12.0)
+ISO,J2.4,NET-(J2-PIN_4),0.588,-0.116,J2.3,/DI,-1.952,-0.116,tips only -2.5 mm apart (need 12.0); tips only 2.5 mm apart (need 12.0)

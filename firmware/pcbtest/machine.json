@@ -1,0 +1,81 @@
+{
+  "_source": "CAD: TwinTap_D_Joints parts.step; motor signs and steps measured on the machine",
+  "left": {
+    "pivot": [
+      -76.0,
+      0.0
+    ],
+    "zero_angle_deg": -8.615,
+    "center_angle_deg": 0.0,
+    "r_zero": 66.753,
+    "r_min": 28.7,
+    "r_max": 119.3,
+    "swing_axis": 1,
+    "swing_sign": -1,
+    "rack_axis": 2,
+    "rack_sign": -1
+  },
+  "right": {
+    "pivot": [
+      76.0,
+      0.0
+    ],
+    "zero_angle_deg": 171.385,
+    "center_angle_deg": 180.0,
+    "r_zero": 66.753,
+    "r_min": 28.7,
+    "r_max": 119.3,
+    "swing_axis": 3,
+    "swing_sign": -1,
+    "rack_axis": 4,
+    "rack_sign": -1
+  },
+  "swing_steps_per_deg": 11.377777777777778,
+  "rack_steps_per_mm": 72.43314169910184,
+  "swing_limit_deg": 15.0,
+  "min_tip_gap": 12.0,
+  "backlash_steps": {
+    "1": 48,
+    "2": 24,
+    "3": 48,
+    "4": 24
+  },
+  "cam": {
+    "axis": 5,
+    "rev_steps": 4096,
+    "lift_steps": 2048,
+    "lower": "forward",
+    "settle_ms": 200,
+    "lift_mm": 4.0
+  },
+  "probe": {
+    "short_max_raw": 800,
+    "open_min_raw": 3300,
+    "retries_on_open": 1
+  },
+  "jog_caps": {
+    "1": 64,
+    "2": 512,
+    "3": 64,
+    "4": 512,
+    "5": 512
+  },
+  "board": {
+    "origin": [
+      0.0,
+      0.0
+    ],
+    "rotation_deg": 0.0,
+    "mirror_x": false
+  },
+  "envelope": {
+    "x": [
+      -36.0,
+      36.0
+    ],
+    "y": [
+      -23.0,
+      23.0
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+  0.153 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.155 >> INDEX DOWN_ZERO
+  0.201 << OK MANUAL DOWN
+  0.202 >> ARM M3 +64
+  0.232 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.233 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=C4367259 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.233 >> GO C4367259
+  0.264 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.264 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.789 << OK DONE STEPS
+  0.789 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator saw nothing on the first M3 +64; repeating.
+  0.795 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.796 >> INDEX DOWN_ZERO
+  0.826 << OK MANUAL DOWN
+  0.827 >> ARM M3 +64
+  0.859 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.859 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=77D091BD plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.859 >> GO 77D091BD
+  0.890 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.891 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  1.449 << OK DONE STEPS
+  1.449 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator: all four M3 driver LEDs lit on the repeat; arm motion not seen. Paper-dot measurement jog follows.
+  0.323 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.324 >> INDEX DOWN_ZERO
+  0.355 << OK MANUAL DOWN
+  0.356 >> ARM M3 +64
+  0.387 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.387 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=89DBEC19 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.388 >> GO 89DBEC19
+  0.418 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.418 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.928 << OK DONE STEPS
+  0.928 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator: paper-dot jog showed NO tip motion. Repeating at operator request.
+  0.069 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.070 >> INDEX DOWN_ZERO
+  0.101 << OK MANUAL DOWN
+  0.101 >> ARM M3 +64
+  0.132 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.133 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=5694E529 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.133 >> GO 5694E529
+  0.164 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.165 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.611 << OK DONE STEPS
+  0.611 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator gave no observation for the 4th +64. Net commanded so far +256. Running M3 -64 (reverse) instead of further +.
+  0.867 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.867 >> INDEX DOWN_ZERO
+  0.899 << OK MANUAL DOWN
+  0.899 >> ARM M3 -64
+  0.931 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.931 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=E43311FD plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.931 >> GO E43311FD
+  0.962 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.962 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  1.409 << OK DONE STEPS
+  1.409 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 -64 half-steps commanded. Position remains UNKNOWN.
+# No observation for the first -64. Running another M3 -64 (net commanded now +128).
+  0.133 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.134 >> INDEX DOWN_ZERO
+  0.165 << OK MANUAL DOWN
+  0.166 >> ARM M3 -64
+  0.197 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.197 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=E42446D3 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.198 >> GO E42446D3
+  0.229 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.229 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.672 << OK DONE STEPS
+  0.672 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 -64 half-steps commanded. Position remains UNKNOWN.
+# Operator: M3 shaft turns (all four LEDs lit) but the right arm does NOT move: shaft-to-arm coupling slipping. M3 - = shaft clockwise from above, so + = anticlockwise (mirror of M1). Net commanded: +128.
+# Operator reports the M3 shaft-to-arm coupling is fixed. Retest M3 +64.
+  0.918 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.919 >> INDEX DOWN_ZERO
+  0.950 << OK MANUAL DOWN
+  0.950 >> ARM M3 +64
+  0.981 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.982 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=4B861C5D plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.982 >> GO 4B861C5D
+  1.012 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  1.012 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  1.777 << OK DONE STEPS
+  1.777 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 +64 half-steps commanded. Position remains UNKNOWN.
+# Previous M3 +64 ran with motor power off: no motion. Repeating.
+  0.390 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.391 >> INDEX DOWN_ZERO
+  0.422 << OK MANUAL DOWN
+  0.422 >> ARM M3 +64
+  0.454 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.454 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=1C66491B plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.455 >> GO 1C66491B
+  0.485 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  0.485 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=12352 left=0 pins=00000 pos=UNKNOWN
+  1.282 << OK DONE STEPS
+  1.282 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator asked for a bigger angle: 2 x M3 -64 back to back (~11 deg clockwise).
+--- move 1/2: M3 -64
+  0.060 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.061 >> INDEX DOWN_ZERO
+  0.091 << OK MANUAL DOWN
+  0.092 >> ARM M3 -64
+  0.123 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.123 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=73344075 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.123 >> GO 73344075
+  0.155 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.155 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.952 << OK DONE STEPS
+  0.952 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 -64 half-steps commanded. Position remains UNKNOWN.
+--- move 2/2: M3 -64
+  0.885 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.885 >> INDEX DOWN_ZERO
+  0.918 << OK MANUAL DOWN
+  0.918 >> ARM M3 -64
+  0.949 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.949 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=FDFFF101 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.950 >> GO FDFFF101
+  0.981 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  0.981 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-12352 left=0 pins=00000 pos=UNKNOWN
+  1.809 << OK DONE STEPS
+  1.809 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M3 -64 half-steps commanded. Position remains UNKNOWN.
+DEMO COMPLETE. Position remains UNKNOWN; re-zero by hand before a test cycle.
+# Operator: 2 x M3 -64 moved the RIGHT ARM ANTICLOCKWISE from above (coupling fixed). So M3 + = clockwise from above, same as M1. Earlier "shaft clockwise on -" was likely viewed from below the deck.

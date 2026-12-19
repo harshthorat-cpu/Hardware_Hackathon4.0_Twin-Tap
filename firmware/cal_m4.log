@@ -1,0 +1,27 @@
+  0.548 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.549 >> INDEX DOWN_ZERO
+  0.580 << OK MANUAL DOWN
+  0.581 >> ARM M4 +128
+  0.612 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=16512 left=0 pins=00000 pos=UNKNOWN
+  0.612 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=1DD24DDD plan=16512 left=0 pins=00000 pos=UNKNOWN
+  0.613 >> GO 1DD24DDD
+  0.644 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=16512 left=0 pins=00000 pos=UNKNOWN
+  0.645 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=16512 left=0 pins=00000 pos=UNKNOWN
+  1.344 << OK DONE STEPS
+  1.344 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M4 +128 half-steps commanded. Position remains UNKNOWN.
+  0.897 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.898 >> INDEX DOWN_ZERO
+  0.929 << OK MANUAL DOWN
+  0.930 >> ARM M4 +256
+  0.961 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=16640 left=0 pins=00000 pos=UNKNOWN
+  0.962 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=F39D26C1 plan=16640 left=0 pins=00000 pos=UNKNOWN
+  0.962 >> GO F39D26C1
+  0.994 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=16640 left=0 pins=00000 pos=UNKNOWN
+  0.994 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=16640 left=0 pins=00000 pos=UNKNOWN
+  1.981 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=16640 left=0 pins=00000 pos=UNKNOWN
+  2.998 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=16640 left=0 pins=00000 pos=UNKNOWN
+  3.693 << OK DONE STEPS
+  3.693 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M4 +256 half-steps commanded. Position remains UNKNOWN.
+# Operator: M4 +256 moved the right rack IN. M4 + = retract, same as M2 (config rack_sign -1 confirmed).

@@ -1,0 +1,8 @@
+build*/
+__pycache__/
+*.exe
+*.obj
+sdkconfig.old
+pcbtest/session.json
+pcbtest/app.log
+pcbtest/results_*

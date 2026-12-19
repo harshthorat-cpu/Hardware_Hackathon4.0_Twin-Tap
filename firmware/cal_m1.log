@@ -1,0 +1,64 @@
+  0.513 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.514 >> INDEX DOWN_ZERO
+  0.544 << OK MANUAL DOWN
+  0.545 >> ARM M1 +64
+  0.577 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.577 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=345E6695 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.577 >> GO 345E6695
+  0.608 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.608 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=64 pins=00000 pos=UNKNOWN
+  1.021 << OK DONE STEPS
+  1.021 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 +64 half-steps commanded. Position remains UNKNOWN.
+# Previous M1 +64 ran with the motor supply barrel unplugged: no motion possible.
+  0.289 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.290 >> INDEX DOWN_ZERO
+  0.320 << OK MANUAL DOWN
+  0.320 >> ARM M1 +64
+  0.352 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.352 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=5F9FAD99 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.353 >> GO 5F9FAD99
+  0.384 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.384 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=64 pins=00000 pos=UNKNOWN
+  0.797 << OK DONE STEPS
+  0.797 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 +64 half-steps commanded. Position remains UNKNOWN.
+  0.163 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.165 >> INDEX DOWN_ZERO
+  0.210 << OK MANUAL DOWN
+  0.210 >> ARM M1 -64
+  0.242 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-4160 left=0 pins=00000 pos=UNKNOWN
+  0.243 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=3F83ED1F plan=-4160 left=0 pins=00000 pos=UNKNOWN
+  0.243 >> GO 3F83ED1F
+  0.274 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-4160 left=0 pins=00000 pos=UNKNOWN
+  0.274 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-4160 left=64 pins=00000 pos=UNKNOWN
+  0.685 << OK DONE STEPS
+  0.685 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 -64 half-steps commanded. Position remains UNKNOWN.
+# Operator: M1 -64 seen anticlockwise, smooth. Next +64 is the paper-dot measurement.
+  0.972 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.973 >> INDEX DOWN_ZERO
+  1.004 << OK MANUAL DOWN
+  1.004 >> ARM M1 +64
+  1.036 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  1.036 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=9906F8FF plan=4160 left=0 pins=00000 pos=UNKNOWN
+  1.037 >> GO 9906F8FF
+  1.067 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  1.068 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=64 pins=00000 pos=UNKNOWN
+  1.481 << OK DONE STEPS
+  1.481 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator: previous +64 (after a -64 reversal) moved the tip about 2 mm at about 40 mm pivot-to-tip radius. Next +64 is same direction (backlash check).
+  0.638 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.639 >> INDEX DOWN_ZERO
+  0.670 << OK MANUAL DOWN
+  0.671 >> ARM M1 +64
+  0.702 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.702 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=61027603 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.703 >> GO 61027603
+  0.734 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=0 pins=00000 pos=UNKNOWN
+  0.734 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=4160 left=64 pins=00000 pos=UNKNOWN
+  1.164 << OK DONE STEPS
+  1.164 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator: same-direction +64 moved the tip about 5 mm at about 40 mm radius (~7 deg, nominal 5.6 deg). Backlash after reversal about 3 mm at tip (~4 deg).

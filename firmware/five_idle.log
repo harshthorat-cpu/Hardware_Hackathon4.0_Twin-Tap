@@ -1,0 +1,13 @@
+# Read-only idle watch A=COM8 B=COM7, 6.0s, no bytes written
+  0.34 B FIVE B SAFE fault=0 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.91 A FIVE A FAULT fault=2 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  1.33 B FIVE B SAFE fault=0 plan=0 left=0 pins=00000 pos=UNKNOWN
+  1.92 A FIVE A FAULT fault=2 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  2.34 B FIVE B SAFE fault=0 plan=0 left=0 pins=00000 pos=UNKNOWN
+  2.91 A FIVE A FAULT fault=2 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  3.33 B FIVE B SAFE fault=0 plan=0 left=0 pins=00000 pos=UNKNOWN
+  3.91 A FIVE A FAULT fault=2 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  4.33 B FIVE B SAFE fault=0 plan=0 left=0 pins=00000 pos=UNKNOWN
+  4.91 A FIVE A FAULT fault=2 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  5.33 B FIVE B SAFE fault=0 plan=0 left=0 pins=00000 pos=UNKNOWN
+  5.91 A FIVE A FAULT fault=2 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN

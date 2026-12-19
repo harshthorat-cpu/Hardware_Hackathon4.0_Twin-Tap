@@ -1,0 +1,4 @@
+mode,ax,ay,bx,by,left,right,net_a,net_b
+CONT,-10,-10,10,-10,A1,A2,NET1,NET1
+CONT,-10,10,10,10,B1,B2,NET2,NET2
+ISO,-10,-10,10,10,A1,B2,NET1,NET2

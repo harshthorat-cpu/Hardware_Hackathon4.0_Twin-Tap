@@ -1,0 +1,14 @@
+2026-12-19 01:25:59.402734
+0.151 M1 SAFE limit=56 fault=0 online=1 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN
+0.16 M1 ARMING limit=56 fault=0 online=1 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN
+0.18 M1 READY limit=56 fault=0 online=1 token=CC756265 remaining=0 mask=0 pins=0 pos=UNKNOWN
+0.189 M1 ACCEPTED
+1.18 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=50 mask=8 pins=8 pos=UNKNOWN
+2.18 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=41 mask=9 pins=9 pos=UNKNOWN
+3.18 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=32 mask=1 pins=1 pos=UNKNOWN
+4.18 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=22 mask=2 pins=2 pos=UNKNOWN
+5.18 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=13 mask=6 pins=6 pos=UNKNOWN
+6.18 M1 JOG limit=56 fault=0 online=1 token=00000000 remaining=4 mask=4 pins=4 pos=UNKNOWN
+6.809 M1 SEQUENCE ENDED PINS LOW
+6.81 M1 FAULT limit=56 fault=1 online=0 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN
+7.81 M1 FAULT limit=56 fault=1 online=1 token=00000000 remaining=0 mask=0 pins=0 pos=UNKNOWN

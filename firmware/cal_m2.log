@@ -1,0 +1,110 @@
+  0.419 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.420 >> INDEX DOWN_ZERO
+  0.466 << OK MANUAL DOWN
+  0.467 >> ARM M2 +64
+  0.498 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=8256 left=0 pins=00000 pos=UNKNOWN
+  0.499 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=2F8E4FCF plan=8256 left=0 pins=00000 pos=UNKNOWN
+  0.499 >> GO 2F8E4FCF
+  0.531 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=8256 left=0 pins=00000 pos=UNKNOWN
+  0.531 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=8256 left=64 pins=00000 pos=UNKNOWN
+  0.957 << OK DONE STEPS
+  0.958 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 +64 half-steps commanded. Position remains UNKNOWN.
+# Operator: M2 +64 no visible rack motion; driver LEDs flickered and motor hummed. Rack was almost fully retracted.
+  1.018 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  1.019 >> INDEX DOWN_ZERO
+  1.050 << OK MANUAL DOWN
+  1.050 >> ARM M2 +256
+  1.082 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=8448 left=0 pins=00000 pos=UNKNOWN
+  1.082 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=0B8EB917 plan=8448 left=0 pins=00000 pos=UNKNOWN
+  1.082 >> GO 0B8EB917
+  1.113 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=8448 left=0 pins=00000 pos=UNKNOWN
+  1.114 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=8448 left=256 pins=00000 pos=UNKNOWN
+  2.115 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=8448 left=29 pins=00060 pos=UNKNOWN
+  2.306 << OK DONE STEPS
+  2.306 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 +256 half-steps commanded. Position remains UNKNOWN.
+# Operator: M2 +256 - rack did not move at all; shaft rotation not observed.
+  0.549 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.551 >> INDEX DOWN_ZERO
+  0.582 << OK MANUAL DOWN
+  0.582 >> ARM M2 -256
+  0.613 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-8448 left=0 pins=00000 pos=UNKNOWN
+  0.613 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=94B7EFA9 plan=-8448 left=0 pins=00000 pos=UNKNOWN
+  0.614 >> GO 94B7EFA9
+  0.645 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8448 left=0 pins=00000 pos=UNKNOWN
+  0.645 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8448 left=256 pins=00000 pos=UNKNOWN
+  1.632 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8448 left=29 pins=000C0 pos=UNKNOWN
+  1.825 << OK DONE STEPS
+  1.825 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 -256 half-steps commanded. Position remains UNKNOWN.
+# Operator: M2 -256 no motion. Found IN3/IN4 swapped between A and the M2 driver; operator corrected the wiring. Earlier M2 runs were with wrong coil order.
+  0.860 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.861 >> INDEX DOWN_ZERO
+  0.892 << OK MANUAL DOWN
+  0.892 >> ARM M2 +128
+  0.924 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.924 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=36D90A57 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.925 >> GO 36D90A57
+  0.956 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.956 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=8320 left=128 pins=00000 pos=UNKNOWN
+  1.625 << OK DONE STEPS
+  1.626 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 +128 half-steps commanded. Position remains UNKNOWN.
+# Previous M2 +128 ran with the motor supply switched off: no motion.
+  0.490 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.491 >> INDEX DOWN_ZERO
+  0.538 << OK MANUAL DOWN
+  0.538 >> ARM M2 +128
+  0.569 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.570 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=DCD8606F plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.570 >> GO DCD8606F
+  0.601 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.602 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=8320 left=128 pins=00000 pos=UNKNOWN
+  1.270 << OK DONE STEPS
+  1.270 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 +128 half-steps commanded. Position remains UNKNOWN.
+# Operator gave no observation for the previous +128 and asked to try again.
+  0.649 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.650 >> INDEX DOWN_ZERO
+  0.680 << OK MANUAL DOWN
+  0.681 >> ARM M2 +128
+  0.712 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.712 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=C6976BB7 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.713 >> GO C6976BB7
+  0.744 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=8320 left=0 pins=00000 pos=UNKNOWN
+  0.744 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=8320 left=128 pins=00000 pos=UNKNOWN
+  1.415 << OK DONE STEPS
+  1.415 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 +128 half-steps commanded. Position remains UNKNOWN.
+# Operator: M2 +128 (wiring fixed, supply on) moved the rack IN a little, smooth. M2 + = retract.
+  0.716 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.717 >> INDEX DOWN_ZERO
+  0.747 << OK MANUAL DOWN
+  0.748 >> ARM M2 -512
+  0.779 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-8704 left=0 pins=00000 pos=UNKNOWN
+  0.779 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=3AB1236B plan=-8704 left=0 pins=00000 pos=UNKNOWN
+  0.780 >> GO 3AB1236B
+  0.810 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=0 pins=00000 pos=UNKNOWN
+  0.810 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=512 pins=00000 pos=UNKNOWN
+  1.796 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=285 pins=000C0 pos=UNKNOWN
+  2.813 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=35 pins=00060 pos=UNKNOWN
+  3.036 << OK DONE STEPS
+  3.037 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 -512 half-steps commanded. Position remains UNKNOWN.
+# Operator: first M2 -512 moved the rack OUT, smooth. Next -512 is the measured one.
+  0.835 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.837 >> INDEX DOWN_ZERO
+  0.867 << OK MANUAL DOWN
+  0.867 >> ARM M2 -512
+  0.899 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-8704 left=0 pins=00000 pos=UNKNOWN
+  0.899 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=25801047 plan=-8704 left=0 pins=00000 pos=UNKNOWN
+  0.900 >> GO 25801047
+  0.931 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=0 pins=00000 pos=UNKNOWN
+  0.931 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=512 pins=00000 pos=UNKNOWN
+  1.933 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=285 pins=000C0 pos=UNKNOWN
+  2.922 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-8704 left=35 pins=00060 pos=UNKNOWN
+  3.146 << OK DONE STEPS
+  3.146 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M2 -512 half-steps commanded. Position remains UNKNOWN.
+# Operator: measured M2 -512 (same direction) moved the rack OUT exactly 7 mm. Nominal 4096/56.5487 = 72.4 half-steps/mm predicts 7.07 mm.

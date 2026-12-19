@@ -1,0 +1,27 @@
+  0.736 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.737 >> INDEX DOWN_ZERO
+  0.768 << OK MANUAL DOWN
+  0.768 >> ARM M1 +16
+  0.799 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=48 left=0 pins=00000 pos=UNKNOWN
+  0.800 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=26581A33 plan=48 left=0 pins=00000 pos=UNKNOWN
+  0.801 >> GO 26581A33
+  0.831 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=48 left=0 pins=00000 pos=UNKNOWN
+  0.832 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=48 left=16 pins=00000 pos=UNKNOWN
+  1.836 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=48 left=3 pins=0000C pos=UNKNOWN
+  2.184 << OK DONE STEPS
+  2.184 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 +16 half-steps commanded. Position remains UNKNOWN.
+  0.755 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.756 >> INDEX DOWN_ZERO
+  0.787 << OK MANUAL DOWN
+  0.788 >> ARM M1 -16
+  0.819 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=-48 left=0 pins=00000 pos=UNKNOWN
+  0.819 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=1412C681 plan=-48 left=0 pins=00000 pos=UNKNOWN
+  0.820 >> GO 1412C681
+  0.851 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=-48 left=0 pins=00000 pos=UNKNOWN
+  0.851 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-48 left=16 pins=00000 pos=UNKNOWN
+  1.868 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=-48 left=3 pins=00006 pos=UNKNOWN
+  2.187 << OK DONE STEPS
+  2.187 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 -16 half-steps commanded. Position remains UNKNOWN.
+# Operator observation: M1 -16 run and this +16/-16 pair both seen; +16 clockwise from above, -16 back anticlockwise to about the start. No buzzing.

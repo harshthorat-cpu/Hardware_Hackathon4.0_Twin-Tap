@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165.6mm" height="161.98mm" viewBox="0 0 165.6 161.98" font-family="Arial">
+<rect x="10.0" y="10.0" width="74.0" height="48.0" fill="none" stroke="#000000" stroke-width="0.25"/>
+<line x1="45.0" y1="34.0" x2="49.0" y2="34.0" stroke="#7f7f7f" stroke-width="0.15"/>
+<line x1="47.0" y1="36.0" x2="47.0" y2="32.0" stroke="#7f7f7f" stroke-width="0.15"/>
+<circle cx="36.99983917830109" cy="43.99921184085987" r="1.15" fill="none" stroke="#d80000" stroke-width="0.2"/>
+<line x1="33.99983917830109" y1="43.99921184085987" x2="39.99983917830109" y2="43.99921184085987" stroke="#d80000" stroke-width="0.12"/>
+<line x1="36.99983917830109" y1="46.99921184085987" x2="36.99983917830109" y2="40.99921184085987" stroke="#d80000" stroke-width="0.12"/>
+<text x="38.59983917830109" y="46.59921184085987" font-size="2.2" fill="#d80000" text-anchor="start">L zero</text>
+<circle cx="57.00016082169891" cy="24.00078815914012" r="1.15" fill="none" stroke="#d80000" stroke-width="0.2"/>
+<line x1="54.00016082169891" y1="24.00078815914012" x2="60.00016082169891" y2="24.00078815914012" stroke="#d80000" stroke-width="0.12"/>
+<line x1="57.00016082169891" y1="27.00078815914012" x2="57.00016082169891" y2="21.00078815914012" stroke="#d80000" stroke-width="0.12"/>
+<text x="58.600160821698914" y="26.600788159140123" font-size="2.2" fill="#d80000" text-anchor="start">R zero</text>
+<rect x="29.66323" y="26.0244" width="34.67354" height="15.9512" fill="none" stroke="#0000cc" stroke-width="0.12" stroke-dasharray="1.0 0.6"/>
+<rect x="39.29872000000002" y="26.71401" width="1.5011400000000001" height="1.5011400000000001" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="40.04929000000001" y="27.864579999999997" font-size="1.2" fill="#0000cc" text-anchor="middle">R2.1</text>
+<rect x="42.69978000000002" y="26.71401" width="1.5011400000000001" height="1.5011400000000001" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="43.450350000000014" y="27.864579999999997" font-size="1.2" fill="#0000cc" text-anchor="middle">R2.2</text>
+<rect x="29.18825" y="32.59410999999999" width="0.94996" height="1.7500600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="29.66323" y="33.869139999999994" font-size="1.2" fill="#0000cc" text-anchor="middle">D1.1</text>
+<rect x="29.18825" y="29.49531" width="0.94996" height="1.7500600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="29.66323" y="30.770339999999997" font-size="1.2" fill="#0000cc" text-anchor="middle">D1.2</text>
+<rect x="53.26364" y="26.846089999999993" width="1.6992600000000002" height="1.6992600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="54.11327" y="28.095719999999993" font-size="1.2" fill="#0000cc" text-anchor="middle">J2.1</text>
+<rect x="50.72364000000001" y="26.846089999999993" width="1.6992600000000002" height="1.6992600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="51.57327000000001" y="28.095719999999993" font-size="1.2" fill="#0000cc" text-anchor="middle">J2.2</text>
+<rect x="48.18364000000002" y="26.846089999999993" width="1.6992600000000002" height="1.6992600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="49.033270000000016" y="28.095719999999993" font-size="1.2" fill="#0000cc" text-anchor="middle">J2.3</text>
+<rect x="45.64364" y="26.846089999999993" width="1.6992600000000002" height="1.6992600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="46.493269999999995" y="28.095719999999993" font-size="1.2" fill="#0000cc" text-anchor="middle">J2.4</text>
+<rect x="34.79403000000001" y="27.373139999999992" width="0.97536" height="0.94996" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="35.281710000000004" y="28.248119999999993" font-size="1.2" fill="#0000cc" text-anchor="middle">R1.1</text>
+<rect x="34.79403000000001" y="25.549419999999998" width="0.97536" height="0.94996" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="35.281710000000004" y="26.4244" font-size="1.2" fill="#0000cc" text-anchor="middle">R1.2</text>
+<rect x="29.26699000000001" y="37.98399" width="0.94996" height="1.7500600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="29.74197000000001" y="39.25902" font-size="1.2" fill="#0000cc" text-anchor="middle">D2.1</text>
+<rect x="29.26699000000001" y="41.08532999999999" width="0.94996" height="1.7500600000000002" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="29.74197000000001" y="42.36035999999999" font-size="1.2" fill="#0000cc" text-anchor="middle">D2.2</text>
+<rect x="63.08709" y="35.29540000000001" width="2.4993600000000002" height="5.10032" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="64.33677" y="38.245560000000005" font-size="1.2" fill="#0000cc" text-anchor="middle">BT1.1</text>
+<rect x="40.188990000000004" y="35.29540000000001" width="2.4993600000000002" height="5.10032" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="41.43867" y="38.245560000000005" font-size="1.2" fill="#0000cc" text-anchor="middle">BT1.1#2</text>
+<rect x="45.38837000000001" y="30.344940000000005" width="15.001240000000001" height="15.001240000000001" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="52.88899000000001" y="38.245560000000005" font-size="1.2" fill="#0000cc" text-anchor="middle">BT1.2</text>
+<rect x="31.575850000000017" y="33.05766" width="0.97536" height="0.94996" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="32.063530000000014" y="33.93264" font-size="1.2" fill="#0000cc" text-anchor="middle">R3.1</text>
+<rect x="31.575850000000017" y="31.233940000000008" width="0.97536" height="0.94996" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="32.063530000000014" y="32.108920000000005" font-size="1.2" fill="#0000cc" text-anchor="middle">R3.2</text>
+<rect x="33.25479" y="41.225030000000004" width="0.70104" height="1.5011400000000001" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="33.60531" y="42.3756" font-size="1.2" fill="#0000cc" text-anchor="middle">SW1.1</text>
+<rect x="36.25453" y="41.225030000000004" width="0.70104" height="1.5011400000000001" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="36.605050000000006" y="42.3756" font-size="1.2" fill="#0000cc" text-anchor="middle">SW1.2</text>
+<rect x="37.755669999999995" y="41.225030000000004" width="0.70104" height="1.5011400000000001" fill="none" stroke="#0000cc" stroke-width="0.1"/>
+<text x="38.10619" y="42.3756" font-size="1.2" fill="#0000cc" text-anchor="middle">SW1.3</text>
+<text x="10.0" y="68.0" font-size="2.6" fill="#000000" text-anchor="start">TwinTap bed template - test_pcb.d356 (bottom up)</text>
+<text x="10.0" y="72.0" font-size="2.2" fill="#000000" text-anchor="start">PRINT AT 100% / ACTUAL SIZE (no fit-to-page).</text>
+<text x="10.0" y="76.0" font-size="2.2" fill="#000000" text-anchor="start">Cut on the black outline: it must match the 74 x 48 mm bed.</text>
+<text x="10.0" y="80.0" font-size="2.2" fill="#000000" text-anchor="start">Top of page = away from you.</text>
+<text x="10.0" y="84.0" font-size="2.2" fill="#000000" text-anchor="start">Red: probe-hole zero (L / R). Blue: pads of the board as it lies.</text>
+<rect x="10.0" y="92.0" width="85.6" height="53.98" fill="none" stroke="#000000" stroke-width="0.3"/>
+<text x="14.0" y="100.0" font-size="3.0" fill="#000000" text-anchor="start">SCALE CHECK: place any bank / ATM / Aadhaar card here.</text>
+<text x="14.0" y="105.0" font-size="3.0" fill="#000000" text-anchor="start">Its edges must match this box exactly.</text>
+<text x="14.0" y="110.0" font-size="3.0" fill="#000000" text-anchor="start">If not, the print was scaled: reprint at 100%.</text>
+<text x="14.0" y="118.0" font-size="2.4" fill="#000000" text-anchor="start">Box = 85.6 x 53.98 mm (ID-1 card standard)</text>
+</svg>

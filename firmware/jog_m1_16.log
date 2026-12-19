@@ -1,0 +1,14 @@
+  0.889 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.890 >> INDEX DOWN_ZERO
+  0.921 << OK MANUAL DOWN
+  0.922 >> ARM M1 +16
+  0.953 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=48 left=0 pins=00000 pos=UNKNOWN
+  0.953 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=7E6B329F plan=48 left=0 pins=00000 pos=UNKNOWN
+  0.954 >> GO 7E6B329F
+  0.985 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=48 left=0 pins=00000 pos=UNKNOWN
+  0.985 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=48 left=16 pins=00000 pos=UNKNOWN
+  2.004 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=48 left=3 pins=0000C pos=UNKNOWN
+  2.321 << OK DONE STEPS
+  2.321 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M1 +16 half-steps commanded. Position remains UNKNOWN.
+# Operator observation: M1 moved a little clockwise viewed from above, no buzzing. Only M1 plugged in. Bed asserted down by operator.

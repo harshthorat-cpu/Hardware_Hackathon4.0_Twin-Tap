@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TwinTap</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --mut:#6b7385; --line:#dfe3ea;
+          --blue:#2563eb; --green:#16a34a; --red:#dc2626; --amber:#d97706; --violet:#7c3aed; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.4 system-ui, Segoe UI, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; align-items:center; gap:12px; padding:10px 16px; background:var(--ink); color:#fff; }
+  header h1 { font-size:17px; margin:0 12px 0 0; letter-spacing:.3px; }
+  header .st { color:#c9d1e0; font-size:13px; }
+  #stop { margin-left:auto; background:var(--red); color:#fff; border:0; border-radius:8px;
+          font-weight:700; font-size:16px; padding:10px 22px; cursor:pointer; }
+  main { display:grid; grid-template-columns: 1fr 380px; gap:14px; padding:14px; height:calc(100vh - 58px); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  #view { display:flex; flex-direction:column; min-height:0; }
+  #board { flex:1; min-height:0; width:100%; background:#0f1a12; border-radius:8px; }
+  #legend { color:var(--mut); font-size:12px; margin-top:6px; }
+  aside { overflow:auto; display:flex; flex-direction:column; gap:10px; }
+  h2 { font-size:13px; text-transform:uppercase; letter-spacing:.6px; color:var(--mut); margin:0 0 8px; display:flex; gap:8px; align-items:center; }
+  h2 .n { background:var(--ink); color:#fff; border-radius:50%; width:20px; height:20px; display:inline-grid; place-items:center; font-size:11px; }
+  h2 .ok { color:var(--green); font-size:15px; }
+  button { font:inherit; border:1px solid var(--line); background:#fff; border-radius:7px; padding:6px 10px; cursor:pointer; }
+  button:hover:not(:disabled) { border-color:var(--blue); }
+  button.pri { background:var(--blue); color:#fff; border-color:var(--blue); }
+  button.on { background:#e8f0ff; border-color:var(--blue); }
+  button.done { background:#e9f8ef; border-color:var(--green); color:#14532d; }
+  button:disabled { opacity:.45; cursor:default; }
+  .row { display:flex; gap:6px; align-items:center; flex-wrap:wrap; margin:4px 0; }
+  select, input[type=file] { font:inherit; max-width:100%; }
+  .mut { color:var(--mut); font-size:12px; }
+  .jog { display:grid; grid-template-columns: repeat(3, 1fr); gap:5px; margin-top:6px; }
+  .jog button { padding:9px 4px; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  td, th { border-bottom:1px solid var(--line); padding:4px 3px; text-align:left; }
+  .PASS { color:var(--green); font-weight:600; } .SHORT { color:var(--red); font-weight:600; }
+  .OPEN_SUSPECT { color:var(--amber); font-weight:600; } .ISOLATED_UNVERIFIED { color:var(--green); }
+  .RETEST, .UNREACHABLE { color:var(--violet); font-weight:600; } .DRY_RUN { color:var(--blue); }
+  #log { font:11px/1.35 Consolas, monospace; color:#334; max-height:150px; overflow:auto; white-space:pre-wrap; }
+  .metric { font-size:13px; } .good { color:var(--green); font-weight:600; } .bad { color:var(--red); font-weight:600; }
+  .chip { border-radius:12px; padding:2px 9px; font-size:12px; border:2px solid transparent; cursor:pointer; color:#111; }
+  .chip.sel { border-color:#111; }
+  #wait { background:#fff7e6; border:1px solid #f5c26b; border-radius:8px; padding:8px; margin-top:6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>TwinTap</h1>
+  <span class="st" id="hdr">no board loaded</span>
+  <button id="stop" title="Esc">STOP</button>
+</header>
+<main>
+  <section class="card" id="view">
+    <svg id="board"></svg>
+    <div id="legend">Board as it lies on the bed, seen from above (+X right, +Y away from you).
+      Colours = nets. White outline = reference pad (click 3 pads to change). L / R = probe tips (after registration).</div>
+  </section>
+  <aside>
+    <div class="card">
+      <h2><span class="n">1</span> Board <span class="ok" id="ok1"></span></h2>
+      <div class="row"><input type="file" id="file" accept=".d356,.ipc,.txt"></div>
+      <div class="row">Probed side:
+        <select id="side"><option value="bottom">bottom (board flipped)</option><option value="top">top</option></select>
+        <button class="pri" id="load">Load</button></div>
+    </div>
+    <div class="card">
+      <h2><span class="n">2</span> Machine <span class="ok" id="ok2"></span></h2>
+      <div class="row"><select id="ports"></select><button id="refresh">&#8635;</button>
+        <button class="pri" id="connect">Connect</button></div>
+      <div class="mut">Motor supply ON, hand near the power cutoff.</div>
+    </div>
+    <div class="card">
+      <h2><span class="n">3</span> Bed down <span class="ok" id="ok3"></span></h2>
+      <div class="row">Cam: <button data-cam="-1">&#9664; back</button><button data-cam="1">forward &#9654;</button>
+        <button class="pri" id="beddown">Bed is fully down</button></div>
+      <div class="mut">Nudge the cam until the bed sits flat on the deck, then confirm.</div>
+    </div>
+    <div class="card">
+      <h2>Manual control &amp; continuity beep</h2>
+      <div class="row"><button id="lift">Lift bed</button><button id="lower">Lower bed</button>
+        <label style="margin-left:6px"><input type="checkbox" id="cont"> Continuity beep</label></div>
+      <div class="row">Probe: <b id="live">&ndash;</b></div>
+      <div class="mut">Move the arms with the jog buttons below (bed down), lift the bed so the tips touch,
+        and board A beeps on a short. Arms are locked while the bed is up.</div>
+    </div>
+    <div class="card">
+      <h2>Nets</h2>
+      <div id="nets" style="display:flex;flex-wrap:wrap;gap:4px"></div>
+      <div class="mut">Click a net to highlight its pads. Same net = should beep; different nets = silent.</div>
+    </div>
+    <div class="card">
+      <h2><span class="n">4</span> Move arms / reference touches <span class="ok" id="ok4"></span></h2>
+      <div class="row">Arm: <button id="armL" class="on">Left (1)</button><button id="armR">Right (2)</button>
+        Step: <select id="size"><option value="0">fine</option><option value="1" selected>medium</option><option value="2">coarse</option></select></div>
+      <div class="jog">
+        <button data-j="swing:-1">&#8634; anticlockwise (a)</button>
+        <button data-j="rack:-1">&#8593; rack out (w)</button>
+        <button data-j="swing:1">&#8635; clockwise (d)</button>
+        <span></span>
+        <button data-j="rack:1">&#8595; rack in (s)</button>
+        <button id="probe">probe?</button>
+      </div>
+      <div id="refq" class="metric" style="margin-top:6px"></div>
+      <table id="touchtab" style="margin-top:8px"></table>
+      <div class="mut">Jog each probe tip onto each reference pad (white outline; look straight down), then press its button.</div>
+    </div>
+    <div class="card">
+      <h2><span class="n">5</span> Register <span class="ok" id="ok5"></span></h2>
+      <div class="row"><button class="pri" id="solve">Solve</button>
+        <button id="forget" title="Use if anything was moved by hand">Forget positions</button>
+        <button id="newreg" title="Board moved: touch all 3 references with both arms">New registration</button></div>
+      <div id="metrics" class="metric mut">Needs all 6 touches.</div>
+      <div style="margin-top:8px"><b>Aim check</b> <span class="mut">(bed stays down)</span>
+        <div class="row"><select id="aimpad"></select>
+          <button id="aimL">Left tip &rarr; pad</button><button id="aimR">Right tip &rarr; pad</button></div>
+        <div class="row mut">Missed by (mm, as seen on the layout):
+          x <input id="aimdx" type="number" step="0.5" value="0" style="width:4em">
+          y <input id="aimdy" type="number" step="0.5" value="0" style="width:4em">
+          <button id="aimlog">Log miss</button></div></div>
+    </div>
+    <div class="card">
+      <h2><span class="n">6</span> Test</h2>
+      <div class="row"><button id="dry">Dry run</button><button class="pri" id="runbtn">Run test</button>
+        <a id="csv" href="/api/results.csv" download="twintap_results.csv">CSV</a></div>
+      <div id="wait" hidden><div id="waitmsg"></div><button class="pri" id="next" style="margin-top:6px">Next (Enter)</button></div>
+      <div id="summary" class="mut"></div>
+      <table id="restab"></table>
+    </div>
+    <div class="card"><h2>Log</h2><div id="log"></div></div>
+  </aside>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const STEPS = [[4, 16, 32], [16, 64, 128], [64, 256, 512]];  // swing, rack, cam half-steps
+let S = null, arm = "left", picking = [], selNet = null;
+const PALETTE = ["#f97316","#22d3ee","#a3e635","#f472b6","#facc15","#60a5fa","#c084fc","#34d399","#fb7185","#fbbf24","#2dd4bf","#e879f9"];
+const netColour = net => { const nets = [...new Set(S.pads.map(p => p.net))].sort(); return PALETTE[nets.indexOf(net) % PALETTE.length]; };
+
+let inFlight = false;   // One machine action at a time: extra clicks are ignored, not queued.
+async function api(path, body) {
+  const quick = ["/api/stop", "/api/next", "/api/probe"].includes(path);
+  if (!quick && inFlight) return false;
+  if (!quick) { inFlight = true; document.body.style.cursor = "progress"; render(); }
+  try {
+    const r = await fetch(path, {method: "POST", headers: {"Content-Type": "application/json"},
+                                 body: JSON.stringify(body || {})});
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok && path !== "/api/probe") alert(j.error || ("Error " + r.status));
+    return r.ok;
+  } finally {
+    if (!quick) { inFlight = false; document.body.style.cursor = ""; }
+    await refresh();
+  }
+}
+async function refresh() {
+  S = await (await fetch("/api/state")).json();
+  render();
+}
+async function ports() {
+  const list = await (await fetch("/api/ports")).json();
+  $("ports").innerHTML = list.map(p => `<option value="${p.device}">${p.device} ${p.serial ? "(" + p.serial + ")" : ""} ${p.desc}</option>`).join("");
+  const a = list.find(p => (p.serial || "").toUpperCase() === "10:20:BA:30:15:C0");
+  if (a) $("ports").value = a.device;
+}
+
+function render() {
+  const ap = $("aimpad"), names = S.pads.map(p => p.name).join("|");
+  if (ap.dataset.names !== names) {
+    const keep = ap.value; ap.dataset.names = names;
+    ap.innerHTML = S.pads.map(p => `<option>${p.name}</option>`).join("");
+    if (keep) ap.value = keep;
+  }
+  ["aimL", "aimR"].forEach(id => $(id).disabled = !S.solution || !S.bed_down || S.running);
+  if (!S) return;
+  $("hdr").textContent = (S.board ? `${S.board} (${S.side} up, ${S.pads.length} pads)` : "no board loaded") +
+    " | " + (S.connected ? "connected " + S.port : "not connected") + (S.running ? " | RUNNING" : "");
+  $("ok1").textContent = S.board ? "\u2713" : "";
+  $("ok2").textContent = S.connected ? "\u2713" : "";
+  $("ok3").textContent = S.bed_down ? "\u2713" : "";
+  $("ok4").textContent = S.refs.length === 3 && S.touches.length === 6 ? "\u2713" : "";
+  $("ok5").textContent = S.solution ? "\u2713" : "";
+  const busy = S.running || !S.connected || inFlight;
+  document.querySelectorAll("[data-j],[data-cam],#beddown,#probe,#connect,#load").forEach(b => b.disabled = S.running);
+  document.querySelectorAll("[data-j]").forEach(b => b.disabled = busy || !S.bed_down);
+  document.querySelectorAll("[data-cam],#beddown,#probe").forEach(b => b.disabled = busy);
+  $("solve").disabled = $("forget").disabled = $("newreg").disabled = S.running;
+  $("dry").disabled = $("runbtn").disabled = busy || !S.solution;
+  $("armL").className = arm === "left" ? "on" : ""; $("armR").className = arm === "right" ? "on" : "";
+  // Manual control
+  $("lift").disabled = busy || !S.bed_down;
+  $("lower").disabled = busy || !S.lifted;
+  $("cont").disabled = busy; $("cont").checked = !!S.cont;
+  if (!S.cont) $("live").textContent = "\u2013";
+  // Nets
+  const nets = [...new Set(S.pads.map(p => p.net))].sort();
+  $("nets").innerHTML = nets.map(n => `<span class="chip ${n === selNet ? "sel" : ""}" data-net="${n}" style="background:${netColour(n)}">${n} (${S.pads.filter(p => p.net === n).length})</span>`).join("");
+  document.querySelectorAll("[data-net]").forEach(c => c.onclick = () => { selNet = selNet === c.dataset.net ? null : c.dataset.net; render(); });
+  // Reference quality, judged before any touch
+  const q = S.ref_quality;
+  if (q && S.refs.length === 3) {
+    const cls = q.verdict === "good" ? "good" : q.verdict === "fair" ? "" : "bad";
+    let t = `<span class="${cls}">${q.verdict === "good" ? "Good references" : q.verdict === "fair" ? "Usable references" : "Bad references"}</span>`;
+    if (q.accuracy != null) t += ` &mdash; expected worst miss about <b>${q.accuracy.toFixed(1)}</b> mm if you aim within 0.25 mm`;
+    if (q.unreachable.length) t += `<br><span class="bad">May be out of reach: ${q.unreachable.join(", ")}</span>`;
+    if (q.small.length) t += `<br>Small pads (harder to aim): ${q.small.join(", ")}`;
+    $("refq").innerHTML = t + `<br><span class="mut">To choose others: click 3 pads on the board.</span>`;
+  } else $("refq").textContent = "";
+  // Touch table
+  $("touchtab").innerHTML = "<tr><th>Reference</th><th>Left probe</th><th>Right probe</th></tr>" +
+    S.refs.map(r => `<tr><td>${r}</td>` + ["left", "right"].map(s =>
+      `<td><button class="${S.touches.includes(s + ":" + r) ? "done" : ""}" data-touch="${s}:${r}" ${S.bed_down && !S.running ? "" : "disabled"}>${S.touches.includes(s + ":" + r) ? "\u2713 " : ""}${s} here</button></td>`).join("") + "</tr>").join("");
+  document.querySelectorAll("[data-touch]").forEach(b => b.onclick = () => {
+    const [side, ref] = b.dataset.touch.split(":"); api("/api/touch", {side, ref}); });
+  // Metrics
+  if (S.solution) {
+    const s = S.solution, good = s.max <= 0.35 && S.accuracy <= 0.8;
+    $("metrics").innerHTML = `Fit error <b>${s.rms.toFixed(2)}</b> mm rms, <b>${s.max.toFixed(2)}</b> max<br>` +
+      `Predicted worst miss on any pad: <b>${S.accuracy.toFixed(2)}</b> mm<br>` +
+      `Board offset (${s.tx.toFixed(1)}, ${s.ty.toFixed(1)}) mm, rotation ${s.phi_deg.toFixed(1)}&deg;<br>` +
+      `<span class="${good ? "good" : "bad"}">${good ? "Good registration" : "Poor: re-touch the references more carefully"}</span>` +
+      `<br>${S.tests.length} tests planned, ${S.skipped} pairs unreachable`;
+  } else if (S.quick_ready) {
+    $("metrics").innerHTML = `<span class="good">Quick re-register:</span> the board placement is still known. ` +
+      `Confirm the bed is down, touch <b>any one</b> reference pad with <b>each</b> arm (2 touches), then Solve. ` +
+      `If the board itself was moved, press New registration.`;
+  } else $("metrics").textContent = "Needs all 6 touches (each arm on each reference pad).";
+  // Wait prompt
+  $("wait").hidden = !S.waiting; $("waitmsg").textContent = S.waiting || "";
+  // Results
+  const res = S.results, counts = {};
+  Object.values(res).forEach(r => counts[r.result] = (counts[r.result] || 0) + 1);
+  $("summary").textContent = Object.keys(res).length ? Object.entries(counts).map(([k, v]) => `${k}: ${v}`).join("  ") : "";
+  $("restab").innerHTML = S.tests.length ? "<tr><th>#</th><th>Pads</th><th>Result</th><th>Raw</th></tr>" +
+    S.tests.map(t => { const r = res[t.id] || {}; return `<tr><td>${t.id}</td><td>${t.code === "M20" ? "cont" : "iso"} ${t.a}&ndash;${t.b}</td><td class="${r.result || ""}">${r.result || ""}</td><td>${r.raw ?? ""}</td></tr>`; }).join("") : "";
+  $("log").textContent = S.log.join("\n"); $("log").scrollTop = 1e9;
+  drawBoard();
+}
+
+function drawBoard() {
+  const svg = $("board");
+  if (!S.pads.length) { svg.innerHTML = ""; return; }
+  const xs = S.pads.flatMap(p => [p.x - p.w / 2, p.x + p.w / 2]), ys = S.pads.flatMap(p => [p.y - p.h / 2, p.y + p.h / 2]);
+  const m = 4, x0 = Math.min(...xs) - m, x1 = Math.max(...xs) + m, y0 = Math.min(...ys) - m, y1 = Math.max(...ys) + m;
+  let X0 = x0, X1 = x1, Y0 = y0, Y1 = y1;
+  if (S.tips) Object.values(S.tips).forEach(([x, y]) => { X0 = Math.min(X0, x - 3); X1 = Math.max(X1, x + 3); Y0 = Math.min(Y0, y - 3); Y1 = Math.max(Y1, y + 3); });
+  svg.setAttribute("viewBox", `${X0} ${-Y1} ${X1 - X0} ${Y1 - Y0}`);
+  const byName = Object.fromEntries(S.pads.map(p => [p.name, p]));
+  const colour = {PASS: "#22c55e", SHORT: "#ef4444", OPEN_SUSPECT: "#f59e0b", ISOLATED_UNVERIFIED: "#86efac",
+                  RETEST: "#a78bfa", UNREACHABLE: "#a78bfa", DRY_RUN: "#60a5fa"};
+  let h = "";
+  S.tests.forEach(t => { const r = S.results[t.id]; if (!r) return; const a = byName[t.a], b = byName[t.b];
+    h += `<line x1="${a.x}" y1="${-a.y}" x2="${b.x}" y2="${-b.y}" stroke="${colour[r.result] || "#999"}" stroke-width="0.35" opacity="0.85"/>`; });
+  S.pads.forEach(p => {
+    const ref = S.refs.includes(p.name), dim = selNet && p.net !== selNet;
+    h += `<g data-pad="${p.name}" style="cursor:pointer" opacity="${dim ? 0.25 : 1}"><title>${p.name} (${p.net})</title>` +
+      `<rect x="${p.x - p.w / 2}" y="${-p.y - p.h / 2}" width="${p.w}" height="${p.h}" rx="0.2" ` +
+      `fill="${netColour(p.net)}" stroke="${ref ? "#fff" : "none"}" stroke-width="${ref ? 0.35 : 0}"/>` +
+      `<text x="${p.x}" y="${-p.y - p.h / 2 - 0.25}" font-size="${Math.max(0.45, Math.min(0.9, p.w * 0.42))}" fill="#e5e7eb" text-anchor="middle">${p.name}</text></g>`;
+  });
+  if (S.tips) [["left", "L", "#ffffff"], ["right", "R", "#ff5555"]].forEach(([side, lab, col]) => {
+    const [x, y] = S.tips[side];
+    h += `<g pointer-events="none"><circle cx="${x}" cy="${-y}" r="0.9" fill="none" stroke="${col}" stroke-width="0.25"/>` +
+      `<path d="M${x - 1.6} ${-y}H${x + 1.6}M${x} ${-y - 1.6}V${-y + 1.6}" stroke="${col}" stroke-width="0.12"/>` +
+      `<text x="${x + 1.1}" y="${-y - 1.1}" font-size="1.4" fill="${col}" font-weight="bold">${lab}</text></g>`;
+  });
+  svg.innerHTML = h;
+  svg.querySelectorAll("[data-pad]").forEach(g => g.onclick = () => pickRef(g.dataset.pad));
+}
+
+function pickRef(name) {
+  if (S.running) return;
+  picking = picking.includes(name) ? picking.filter(n => n !== name) : [...picking, name];
+  if (picking.length === 3) { api("/api/refs", {refs: picking}); picking = []; }
+  else $("legend").textContent = `Choosing references: ${picking.join(", ")} (${3 - picking.length} more)`;
+}
+
+function jog(kind, dir) {
+  const k = +$("size").value, axis = kind === "swing" ? (arm === "left" ? 1 : 3) : kind === "rack" ? (arm === "left" ? 2 : 4) : 5;
+  const n = kind === "swing" ? STEPS[k][0] : kind === "rack" ? STEPS[k][1] : STEPS[k][2];
+  return api("/api/jog", {axis, steps: dir * n});
+}
+
+$("stop").onclick = () => api("/api/stop");
+$("load").onclick = async () => {
+  const f = $("file").files[0]; if (!f) return alert("Choose the board's .d356 file first");
+  api("/api/load", {name: f.name, text: await f.text(), side: $("side").value});
+};
+$("refresh").onclick = ports;
+$("connect").onclick = () => api("/api/connect", {port: $("ports").value});
+$("beddown").onclick = () => api("/api/bed_down");
+$("armL").onclick = () => { arm = "left"; render(); };
+$("armR").onclick = () => { arm = "right"; render(); };
+document.querySelectorAll("[data-j]").forEach(b => b.onclick = () => { const [k, d] = b.dataset.j.split(":"); jog(k, +d); });
+document.querySelectorAll("[data-cam]").forEach(b => b.onclick = () => jog("cam", +b.dataset.cam));
+$("probe").onclick = async () => { await api("/api/probe"); alert("Probe RAW = " + S.raw + (S.raw <= 800 ? " (SHORT)" : S.raw >= 3300 ? " (OPEN)" : " (unclear)")); };
+$("solve").onclick = () => api("/api/solve");
+let aimSide = "left";
+$("aimL").onclick = () => { aimSide = "left"; api("/api/goto", {side: "left", pad: $("aimpad").value}); };
+$("aimR").onclick = () => { aimSide = "right"; api("/api/goto", {side: "right", pad: $("aimpad").value}); };
+$("aimlog").onclick = () => api("/api/aim", {side: aimSide, pad: $("aimpad").value, dx: $("aimdx").value, dy: $("aimdy").value});
+$("lift").onclick = () => api("/api/lift");
+$("lower").onclick = () => api("/api/lower");
+$("cont").onchange = () => api("/api/cont", {on: $("cont").checked});
+setInterval(async () => {
+  if (!S || !S.cont || S.running || !S.connected || keyBusy || inFlight) return;
+  const r = await fetch("/api/probe", {method: "POST", headers: {"Content-Type": "application/json"}, body: "{}"});
+  if (!r.ok) return;
+  const st = await (await fetch("/api/state")).json();
+  const raw = st.raw;
+  $("live").textContent = raw == null ? "\u2013" : raw <= 800 ? `SHORT (RAW ${raw})` : raw >= 3300 ? `OPEN (RAW ${raw})` : `unclear (RAW ${raw})`;
+  $("live").style.color = raw != null && raw <= 800 ? "#16a34a" : "";
+}, 700);
+$("forget").onclick = () => confirm("Forget the arm positions? (Use this if an arm or the cam was moved by hand.) The board placement is kept, so 2 touches will re-register.") && api("/api/forget");
+$("newreg").onclick = () => confirm("Start a full registration? Use this if the board was moved. You will need all 6 touches.") && api("/api/new_registration");
+$("dry").onclick = () => confirm("Dry run: arms visit every pair, bed stays down. Start?") && api("/api/start", {dry: true});
+$("runbtn").onclick = () => confirm("Run the real test? The bed will lift at every pair. Board must be bare and unpowered.") && api("/api/start", {dry: false});
+$("next").onclick = () => api("/api/next");
+let keyBusy = false;
+document.addEventListener("keydown", async e => {
+  if (e.key === "Escape") { api("/api/stop"); return; }
+  if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
+  if (e.key === "Enter" && S && S.waiting) { api("/api/next"); return; }
+  if (keyBusy || !S || S.running) return;
+  const k = e.key.toLowerCase();
+  if (k === "1") { arm = "left"; render(); } else if (k === "2") { arm = "right"; render(); }
+  else if (k === "[" || k === "]") { $("size").value = Math.max(0, Math.min(2, +$("size").value + (k === "]" ? 1 : -1))); }
+  else if ("adws".includes(k) && k.length === 1) {
+    keyBusy = true;
+    try { await jog(k === "a" || k === "d" ? "swing" : "rack", k === "d" || k === "s" ? 1 : -1); } finally { keyBusy = false; }
+  }
+});
+ports(); refresh(); setInterval(refresh, 700);
+</script>
+</body>
+</html>

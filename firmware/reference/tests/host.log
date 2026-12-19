@@ -1,0 +1,8 @@
+4 candidate pads, 4 planned pairs, 2 unreachable pairs. Review scope before running.
+4 test pairs. Results go to results_20261217_050352_530254.csv
+1 OK TEST 1 PASS RAW=123
+2 OK TEST 2 ISOLATED_UNVERIFIED RAW=123
+3 OK TEST 3 ISOLATED_UNVERIFIED RAW=123
+4 OK TEST 4 PASS RAW=123
+OK PARK
+PASS planner, registration, pairing, exclusions, serial mock, CSV output

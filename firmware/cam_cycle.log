@@ -1,0 +1,161 @@
+# Cam cycle: 4 x M5 +512 to the peak, 5 s pause, 4 x M5 +512 back to the bottom.
+--- move 1/4: M5 +512
+  0.795 << FIVE A SAFE fault=0 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.796 >> INDEX DOWN_ZERO
+  0.827 << OK MANUAL DOWN
+  0.828 >> ARM M5 +512
+  0.875 << FIVE A ARMING fault=0 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.875 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=9AB62BAB plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.875 >> GO 9AB62BAB
+  0.905 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.905 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.921 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.902 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.915 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.896 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.911 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.900 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  7.248 << OK DONE STEPS
+  7.248 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+--- move 2/4: M5 +512
+  0.803 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.804 >> INDEX DOWN_ZERO
+  0.835 << OK MANUAL DOWN
+  0.835 >> ARM M5 +512
+  0.866 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.866 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=0D83BE69 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.866 >> GO 0D83BE69
+  0.898 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.898 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.887 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.891 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.907 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.891 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.904 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.887 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  7.203 << OK DONE STEPS
+  7.203 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+--- move 3/4: M5 +512
+  0.797 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.798 >> INDEX DOWN_ZERO
+  0.829 << OK MANUAL DOWN
+  0.830 >> ARM M5 +512
+  0.860 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.861 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=0312D75F plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.861 >> GO 0312D75F
+  0.893 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.893 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.896 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.881 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.883 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.898 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.883 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.887 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  7.204 << OK DONE STEPS
+  7.204 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+--- move 4/4: M5 +512
+  0.803 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.803 >> INDEX DOWN_ZERO
+  0.833 << OK MANUAL DOWN
+  0.834 >> ARM M5 +512
+  0.865 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.865 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=AE4F94A5 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.866 >> GO AE4F94A5
+  0.896 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.896 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.885 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.898 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.882 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.900 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.902 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.888 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  7.204 << OK DONE STEPS
+  7.204 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+DEMO COMPLETE. Position remains UNKNOWN; re-zero by hand before a test cycle.
+PEAK REACHED - pausing 5 s for the lift measurement
+--- move 1/4: M5 +512
+  0.000 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.001 >> INDEX DOWN_ZERO
+  0.031 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.031 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.031 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.031 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.031 << OK MANUAL DOWN
+  0.032 >> ARM M5 +512
+  0.063 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.063 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=31C85F45 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.064 >> GO 31C85F45
+  0.095 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.095 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.099 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.083 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.088 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.105 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.090 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.074 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.393 << OK DONE STEPS
+  6.393 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+--- move 2/4: M5 +512
+  0.801 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.802 >> INDEX DOWN_ZERO
+  0.833 << OK MANUAL DOWN
+  0.834 >> ARM M5 +512
+  0.865 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.865 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=19B2E9C1 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.866 >> GO 19B2E9C1
+  0.897 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.897 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.883 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.901 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.888 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.907 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.893 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.878 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  7.196 << OK DONE STEPS
+  7.197 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+--- move 3/4: M5 +512
+  0.787 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.788 >> INDEX DOWN_ZERO
+  0.818 << OK MANUAL DOWN
+  0.819 >> ARM M5 +512
+  0.850 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.850 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=B2E4485F plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.850 >> GO B2E4485F
+  0.882 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.882 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.865 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.882 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.885 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.870 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.874 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.873 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  7.191 << OK DONE STEPS
+  7.191 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+--- move 4/4: M5 +512
+  0.801 << FIVE A FAULT fault=1 online=1 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+  0.802 >> INDEX DOWN_ZERO
+  0.833 << OK MANUAL DOWN
+  0.834 >> ARM M5 +512
+  0.866 << FIVE A ARMING fault=1 online=1 bed=MANUAL_DOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.866 << FIVE A READY fault=0 online=1 bed=MANUAL_DOWN token=FC756AF1 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.867 >> GO FC756AF1
+  0.897 << FIVE A WAIT_ACK fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  0.897 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  1.899 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  2.884 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  3.881 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  4.896 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  5.882 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  6.898 << FIVE A RUNNING fault=0 online=1 bed=UNKNOWN token=00000000 plan=20992 left=0 pins=00000 pos=UNKNOWN
+  7.216 << OK DONE STEPS
+  7.216 << FIVE A FAULT fault=1 online=0 bed=UNKNOWN token=00000000 plan=0 left=0 pins=00000 pos=UNKNOWN
+PASS M5 +512 half-steps commanded. Position remains UNKNOWN.
+DEMO COMPLETE. Position remains UNKNOWN; re-zero by hand before a test cycle.
+CAM CYCLE COMPLETE - bed should be back at the cam zero
